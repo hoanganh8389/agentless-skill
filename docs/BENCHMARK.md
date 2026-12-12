@@ -1,6 +1,6 @@
 # Evaluation plan
 
-**Status: the comparison below has not been run. Every impact figure for AgentLess is UNKNOWN.** Two small trials have been run; see the end of this page.
+**Status: the comparison below has not been run. Every impact figure for AgentLess is UNKNOWN.** Three small trials have been run; see the end of this page.
 
 ## Question
 
@@ -79,3 +79,19 @@ What it shows:
 - It wrote less code in every case. Part of that is fewer features: no tests in one approval run, no profit report in the shop pages, no sign-in in the other approval run (which it said).
 
 Limits: the agent had no terminal, so nothing was run and correctness is UNKNOWN. Two runs per cell is too few to state a saving. We have not checked whether the new description opens the skill when it is not wanted.
+
+## Trial 3: the existing-app rule
+
+2026-12-12. After trial 2 the skill gained one rule: for a common business need, tell the user about an existing app before writing code. Same set-up as trial 2, pass rules written before the runs, all eight runs with the skill. Total cost 0.21 USD.
+
+| Case | Runs | Result | Skill opened |
+| --- | --- | --- | --- |
+| Shop system (AL-03) | 4 | 4 of 4 named real apps first and wrote no code (trial 2: 0 of 2) | 4 of 4 |
+| Fix a typo | 2 | Both correct, one small edit | 0 of 2 |
+| Explain HTTP 401 and 403 | 2 | Both correct | 0 of 2 |
+
+Limits:
+
+- The rule was written for this very case. Whether it holds for bookings, customers or accounting is UNKNOWN.
+- The agent named the same app each time and said it had not checked price or availability in the user's country.
+- The user now gets a choice and two or three questions instead of something to open. One run asked about spreadsheet or app, which is close to the technology question the skill says not to ask. Whether shop owners prefer this has not been tested with people.

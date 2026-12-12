@@ -25,6 +25,8 @@ Consider only the plausible ones. These are options, not stages to climb:
 5. A framework, when the need includes roles, workflow, shared records or a long life.
 6. New code, only for the part that is missing.
 
+For a common business need (selling, stock, bookings, customers, accounting), do not start with code. First tell the user about one existing app that could do it, or say in one line why none fits. Name only apps you know exist, and say what you have not checked. Build their own when they choose that, or when no app fits.
+
 Reject any route that cannot protect what the task touches: money, personal data, access rights, records that must not change. Such a need may start at route 3 or 5 on day one. Never trade a required safeguard for speed.
 
 ## 3. Look up only what changes the decision

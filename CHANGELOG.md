@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.0-experimental.3 (2026-12-12)
+
+- New rule in section 2: for a common business need, tell the user about one existing app before writing code, and name only apps that exist.
+- Third trial recorded: the shop case now passes 4 of 4, and the skill stayed closed in 4 of 4 small tasks.
+
 ## 0.1.0-experimental.2 (2026-12-12)
 
 - The skill's description now names build requests and quick requests that touch money, personal data or public access, so agents open it when it matters. The instructions are unchanged.

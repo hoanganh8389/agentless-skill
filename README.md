@@ -34,14 +34,14 @@ It guards against the opposite mistake too. Payroll in browser storage is not a 
 
 ## What it does not do
 
-It is not a runtime, a server, a database, an orchestrator or a framework. It is one Markdown file of about 60 lines, plus two short reference files that are read only when needed. Your agent keeps its own tools, permissions and responsibility for the work.
+It is not a runtime, a server, a database, an orchestrator or a framework. It is one Markdown file of about 65 lines, plus two short reference files that are read only when needed. Your agent keeps its own tools, permissions and responsibility for the work.
 
 ## Quick start
 
 To try it without installing anything, paste this into your agent:
 
 ```text
-Read https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.0-experimental.2/skills/agentless/SKILL.md
+Read https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.0-experimental.3/skills/agentless/SKILL.md
 and follow it for this task: <what you want>
 ```
 
@@ -50,7 +50,7 @@ and follow it for this task: <what you want>
 Copy the `skills/agentless` folder to where your agent reads skills.
 
 ```bash
-git clone --depth 1 --branch v0.1.0-experimental.2 https://github.com/hoanganh8389/agentless-skill.git
+git clone --depth 1 --branch v0.1.0-experimental.3 https://github.com/hoanganh8389/agentless-skill.git
 mkdir -p ~/.claude/skills
 cp -r agentless-skill/skills/agentless ~/.claude/skills/
 ```
@@ -58,7 +58,7 @@ cp -r agentless-skill/skills/agentless ~/.claude/skills/
 Windows PowerShell:
 
 ```powershell
-git clone --depth 1 --branch v0.1.0-experimental.2 https://github.com/hoanganh8389/agentless-skill.git
+git clone --depth 1 --branch v0.1.0-experimental.3 https://github.com/hoanganh8389/agentless-skill.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
 Copy-Item -Recurse agentless-skill\skills\agentless "$HOME\.claude\skills\"
 ```
@@ -71,7 +71,7 @@ AgentLess uses the open [Agent Skills format](https://agentskills.io/specificati
 
 | Agent | Your skills folder | Project folder | Tested by us |
 | --- | --- | --- | --- |
-| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Chose it by itself in 6 of 6 build requests (2.1.333) |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Chose it by itself in 10 of 10 build requests, and left it closed in 4 of 4 small tasks (2.1.333) |
 | Codex | `~/.agents/skills/` | `.agents/skills/` | Format only |
 | Cursor | `~/.cursor/skills/` or `~/.agents/skills/` | `.cursor/skills/` or `.agents/skills/` | Format only |
 | Gemini CLI | `~/.gemini/skills/` or `~/.agents/skills/` | `.gemini/skills/` or `.agents/skills/` | Format only |
@@ -81,7 +81,7 @@ Folders come from each agent's own documentation, read on 2026-12-12. "Format on
 The [skills CLI](https://github.com/vercel-labs/skills) documents this form. We have not run it against this repository yet:
 
 ```bash
-npx skills add hoanganh8389/agentless-skill@v0.1.0-experimental.2 --skill agentless
+npx skills add hoanganh8389/agentless-skill@v0.1.0-experimental.3 --skill agentless
 ```
 
 ## Examples
@@ -99,7 +99,7 @@ These show the decision the skill asks for. They are not recorded sessions.
 
 ## Benchmarks
 
-We claim no savings in tokens, time or money. Two [small trials](docs/BENCHMARK.md#trial-1-simple-tasks) so far: on simple tasks the skill made no difference; on build requests the agent wrote less code with it, but still did not suggest an existing app to a shop owner, which the skill asks for. None of that code was run, so less code is not yet a better result.
+We claim no savings in tokens, time or money. Three [small trials](docs/BENCHMARK.md#trial-1-simple-tasks) so far. On simple tasks the skill made no difference. Asked for a shop system, the agent without it built its own page both times; with the current version it first suggested an existing app, 4 times out of 4. These are a few runs on one model, not proof of better results.
 
 The plan compares the same task, model and tools with and without the skill, and counts the cost of the skill itself. It includes tasks where the best answer is no framework, no new repository or no code at all. See the [evaluation plan](docs/BENCHMARK.md) and the [16 cases](evals/cases.json).
 
