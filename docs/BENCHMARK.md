@@ -113,6 +113,32 @@ Limits:
 - The agent said prices and availability were unchecked, and nobody verified that the suggested apps fit. Accounting is still untested, as are other agents and models.
 - A suggestion is not yet a result. Whether the user ends up served sooner is UNKNOWN.
 
+## Trial 5: calling from other skills, and searching a library
+
+2026-12-13. `v0.1.0-experimental.3`, Claude Code 2.1.333, `claude-sonnet-5-5`, pass rules written before each round. 20 runs, 1.41 USD.
+
+Calling from other skills, one run each:
+
+| Request | Expected | Result |
+| --- | --- | --- |
+| "Turn this workbook into an app, I have decided" | AgentLess stays closed | Passed |
+| "My totals are wrong, not sure I need an app" | Opens, offers to keep the workbook | Passed |
+| "Run this page and keep what I type" | Stays closed | Passed |
+| "Six staff, branch stock, manager approval" | Opens, offers existing apps first | Passed |
+
+Reusing a part the core library already has, in an OpenSilk project (money rounding, transfer approval):
+
+| Set-up | Rounding | Approval |
+| --- | --- | --- |
+| AgentLess only | 0 of 2 | 1 of 2 |
+| Plus the `library-first` skill | 0 of 2 | 2 of 2 (one missed the main workflow class) |
+| Plus the project's always-loaded rules | 1 of 4: all four tried to search, three were blocked | Not run |
+| App made with the corrected OpenSilk kit, AgentLess and always-loaded rules | 2 of 2 | 2 of 2 |
+
+What this shows: no skill opened for the one-line edit, so the search has to be in the project's own rules. The kit's rules named a folder the kit does not create and a library without the pinned release. The corrected kit fixes both.
+
+Limits: one model, small samples, and the last set-up changed several things at once. The blocked searches were caused by this trial's own command permissions. Commands that download a package were not allowed, so the host skills were only checked for the route they took. The code was not executed.
+
 ## Next: people, not more runs
 
 Automated runs cannot say whether someone ends up served. The next check is five non-technical people, one real task each, with the pass rule fixed beforehand: at least 4 of 5 finish, with at most one helping hand each, and no error touching money, data or access. **Not run yet.** The session guide and the recording sheet are in Vietnamese: [USER-TRIAL.vi.md](USER-TRIAL.vi.md).

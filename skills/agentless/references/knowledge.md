@@ -32,7 +32,7 @@ A high test count or a popular repository does not answer any of these.
 
 ## Bizcity Open Library (optional)
 
-For projects built on OpenSilk. With a local copy of [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform):
+For projects built on OpenSilk. If the project's own instructions give a search command, run that one. Otherwise, with a local copy of [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform) (apps made with an OpenSilk kit have it in `.opensilk/bizcity-platform`):
 
 ```bash
 node <bizcity-platform>/tools/library-agent.mjs search "<intent>" --release <installed version> --limit 3
@@ -41,7 +41,8 @@ node <bizcity-platform>/tools/library-agent.mjs search "<intent>" --release <ins
 Without a copy, read the static file for the installed version, `library/_agent/open-silk/<version>.json`, at a fixed commit.
 
 - `INDEX_STALE`: the installed version is not indexed. Check the source at that tag; do not trust results from another version.
-- `NOT_FOUND`: not in the index. The source may still have it.
+- `NOT_FOUND`: not in the index. Search once more with a shorter word ("approval", not "manager approves a transfer"). The source may still have it.
+- Read the summary before using a result, and check the source for a deprecation note.
 - `withheld`: the text was held back for review. Read the source.
 
 Other ecosystems have their own indexes. Nothing in this skill needs this one.
