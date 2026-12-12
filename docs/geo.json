@@ -1,0 +1,17 @@
+{
+  "$schema": "https://github.com/hoanganh8389/opensilk-growth/blob/main/schema/geo-manifest.schema.json",
+  "schema": "opensilk_geo@1",
+  "entity_id": "agentless-skill",
+  "kind": "skill-pack",
+  "name": "AgentLess Skill",
+  "summary": {
+    "en": "A small open-source Agent Skill that tells AI agents to choose the simplest safe route to a result, reuse what exists, deliver a verified small win and stop, instead of overengineering.",
+    "vi": "Một Agent Skill nhỏ, mã nguồn mở, dặn agent AI chọn đường đơn giản nhất mà an toàn, dùng lại thứ đã có, giao một kết quả nhỏ đã kiểm rồi dừng, thay vì làm quá tay."
+  },
+  "domain": "developer-tools",
+  "intents": ["avoid-overengineering", "reduce-unnecessary-tokens", "reuse-existing-code", "agent-skills"],
+  "foundations": [],
+  "trust": { "standard": null, "status": "unverified", "evidence_ref": null, "scope": [] },
+  "visibility": "public",
+  "author": "hoanganh8389"
+}
