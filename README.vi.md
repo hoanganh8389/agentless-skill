@@ -101,7 +101,7 @@ Bảng này cho thấy quyết định mà skill yêu cầu, không phải phiê
 
 Chúng tôi không nói tiết kiệm được bao nhiêu token, thời gian hay tiền. Đã có bốn [đợt thử nhỏ](docs/BENCHMARK.md#trial-1-simple-tasks). Với việc đơn giản, skill không tạo khác biệt. Khi được nhờ làm hệ thống cửa hàng, đặt lịch tiệm tóc hay sổ khách hàng dùng chung, agent không có skill tự dựng công cụ riêng 6 / 6 lần; với bản hiện tại, nó gợi ý ứng dụng sẵn có trước, 8 / 8 lần. Đây là vài lượt trên một model, chưa chứng minh kết quả tốt hơn.
 
-Kế hoạch là so cùng việc, cùng model, cùng công cụ, có và không có skill, tính cả chi phí của chính skill. Trong đó có những việc mà đáp án tốt nhất là không dùng framework, không tạo repo mới hoặc không viết dòng mã nào. Xem [kế hoạch đánh giá](docs/BENCHMARK.md) và [16 ca](evals/cases.json).
+Kế hoạch là so cùng việc, cùng model, cùng công cụ, có và không có skill, tính cả chi phí của chính skill. Trong đó có những việc mà đáp án tốt nhất là không dùng framework, không tạo repo mới hoặc không viết dòng mã nào. Xem [kế hoạch đánh giá](docs/BENCHMARK.md), [16 ca](evals/cases.json) và [cách chạy buổi dùng thử với người thật](docs/USER-TRIAL.vi.md) (chưa chạy).
 
 ## Giới hạn
 
