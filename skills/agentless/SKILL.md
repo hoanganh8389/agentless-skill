@@ -1,6 +1,6 @@
 ---
 name: agentless
-description: Choose the simplest safe way to reach a result before adding code, agents, dependencies or a framework, then deliver a small verified win and stop. Use when deciding whether to build, configure, reuse or upgrade; when picking a library, framework or existing app; when a small tool is growing into something bigger; or when a plan looks heavier than the need. Skip for obvious small edits and for tasks whose route is already clear.
+description: Choose the simplest safe way to reach a result before adding code, agents, dependencies or a framework, then deliver a small verified win and stop. Use when the user asks to build an app, system or tool; when deciding whether to build, configure, reuse or upgrade; when picking a library, framework or existing app; when a small tool is growing into something bigger; or when a quick request touches money, personal data or public access. Skip for small edits and direct questions.
 license: MIT
 ---
 

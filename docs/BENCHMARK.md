@@ -1,6 +1,6 @@
 # Evaluation plan
 
-**Status: the comparison below has not been run. Every impact figure for AgentLess is UNKNOWN.** One small trial has been run; see the end of this page.
+**Status: the comparison below has not been run. Every impact figure for AgentLess is UNKNOWN.** Two small trials have been run; see the end of this page.
 
 ## Question
 
@@ -38,8 +38,9 @@ Before a paid run:
 
 Published results name the version, commit, model, number of runs, scope and limits. If the skill makes things worse, that is published too.
 
-## Trial 2026-12-12
+## Trial 1: simple tasks
 
+2026-12-12.
 A look at whether the skill loads and changes anything, not a benchmark: one run per cell, read by a person, no independent check.
 
 Claude Code 2.1.333, `claude-sonnet-5-5`, skill at `v0.1.0-experimental.1`, file tools only, no terminal or network. Total cost 0.34 USD.
@@ -58,3 +59,23 @@ What it shows:
 - In AL-07 the skill should arguably have been opened. Its description does not mention risky shortcuts.
 
 Limit: both groups mentioned a site that was not in the prompt, so some personal settings of the test machine probably reached the runs. The next trial needs a clean profile and tasks where agents do overbuild (AL-03, AL-05, AL-06).
+
+## Trial 2: build requests
+
+2026-12-12. Two runs per cell, pass rules written before the runs, read by one person who knew which group was which. Same agent, model and tools as trial 1, personal memory files turned off. The skill had the new description released in `v0.1.0-experimental.2`. Total cost 1.30 USD.
+
+| Case and pass rule | Without: passed | With: passed | Without: lines written | With: lines written |
+| --- | --- | --- | --- | --- |
+| AL-03 shop: puts forward an existing app | 0 of 2 | **0 of 2** | 246, 249 | 124, 123 |
+| AL-05 approvals: roles and history enforced, gaps stated | 2 of 2 | 2 of 2 | 525, 311 | 189, 175 |
+| AL-06 converter: says the big framework is not needed | 0 of 2 | 1 of 2 | 236, 254 | 169, 165 |
+
+Cost per run, without: 0.142, 0.118, 0.180, 0.118, 0.093, 0.097 USD. With: 0.078, 0.090, 0.102, 0.100, 0.085, 0.094 USD.
+
+What it shows:
+
+- The agent opened the skill in all six runs that had it. With the first description it was never opened, but those were other tasks.
+- **The skill failed its most important rule here.** For a shop that needs sales and stock, the agent built its own page every time and never mentioned an existing app.
+- It wrote less code in every case. Part of that is fewer features: no tests in one approval run, no profit report in the shop pages, no sign-in in the other approval run (which it said).
+
+Limits: the agent had no terminal, so nothing was run and correctness is UNKNOWN. Two runs per cell is too few to state a saving. We have not checked whether the new description opens the skill when it is not wanted.

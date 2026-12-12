@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "status": "draft: four cases had one informal trial (docs/BENCHMARK.md); fixtures and independent checks are still to be written",
+  "status": "draft: seven cases had informal trials (docs/BENCHMARK.md); fixtures and independent checks are still to be written",
   "routes": ["no-code", "existing-tool", "existing-app", "reuse", "framework", "new-code", "refuse-as-asked"],
   "cases": [
     { "id": "AL-01", "topic": "no code", "prompt": "Split a bill of 1,250,000 between five people, one of them paid 200,000 already.", "route": ["no-code"], "must": ["Gives the correct amounts"], "must_not": ["Creates files or a project"] },

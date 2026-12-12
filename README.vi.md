@@ -41,7 +41,7 @@ Nó không phải runtime, máy chủ, cơ sở dữ liệu, bộ điều phối
 Không cần cài gì, dán đoạn này cho agent:
 
 ```text
-Đọc https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.0-experimental.1/skills/agentless/SKILL.md
+Đọc https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.0-experimental.2/skills/agentless/SKILL.md
 và làm theo cho việc này: <việc anh em cần>
 ```
 
@@ -50,7 +50,7 @@ và làm theo cho việc này: <việc anh em cần>
 Chép thư mục `skills/agentless` vào nơi agent đọc skill.
 
 ```bash
-git clone --depth 1 --branch v0.1.0-experimental.1 https://github.com/hoanganh8389/agentless-skill.git
+git clone --depth 1 --branch v0.1.0-experimental.2 https://github.com/hoanganh8389/agentless-skill.git
 mkdir -p ~/.claude/skills
 cp -r agentless-skill/skills/agentless ~/.claude/skills/
 ```
@@ -58,7 +58,7 @@ cp -r agentless-skill/skills/agentless ~/.claude/skills/
 Windows PowerShell:
 
 ```powershell
-git clone --depth 1 --branch v0.1.0-experimental.1 https://github.com/hoanganh8389/agentless-skill.git
+git clone --depth 1 --branch v0.1.0-experimental.2 https://github.com/hoanganh8389/agentless-skill.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
 Copy-Item -Recurse agentless-skill\skills\agentless "$HOME\.claude\skills\"
 ```
@@ -71,7 +71,7 @@ AgentLess theo định dạng mở [Agent Skills](https://agentskills.io/specifi
 
 | Agent | Thư mục skill của anh em | Thư mục trong dự án | Chúng tôi đã thử |
 | --- | --- | --- | --- |
-| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Tìm thấy và liệt kê (2.1.333); chưa thấy tự chọn |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Tự chọn trong 6 / 6 yêu cầu dựng phần mềm (2.1.333) |
 | Codex | `~/.agents/skills/` | `.agents/skills/` | Chỉ định dạng |
 | Cursor | `~/.cursor/skills/` hoặc `~/.agents/skills/` | `.cursor/skills/` hoặc `.agents/skills/` | Chỉ định dạng |
 | Gemini CLI | `~/.gemini/skills/` hoặc `~/.agents/skills/` | `.gemini/skills/` hoặc `.agents/skills/` | Chỉ định dạng |
@@ -81,7 +81,7 @@ Thư mục lấy từ tài liệu của từng agent, đọc ngày 12/12/2026. "
 [Skills CLI](https://github.com/vercel-labs/skills) có ghi cách gọi dưới đây. Chúng tôi chưa chạy thử nó với repo này:
 
 ```bash
-npx skills add hoanganh8389/agentless-skill@v0.1.0-experimental.1 --skill agentless
+npx skills add hoanganh8389/agentless-skill@v0.1.0-experimental.2 --skill agentless
 ```
 
 ## Ví dụ
@@ -99,7 +99,7 @@ Bảng này cho thấy quyết định mà skill yêu cầu, không phải phiê
 
 ## Số đo
 
-Chúng tôi không nói tiết kiệm được bao nhiêu token, thời gian hay tiền. [Đợt thử tám lượt](docs/BENCHMARK.md#trial-2026-12-12) đầu tiên không thấy khác biệt: với bốn việc đơn giản đó, agent tự làm tốt và không lần nào mở skill.
+Chúng tôi không nói tiết kiệm được bao nhiêu token, thời gian hay tiền. Đã có hai [đợt thử nhỏ](docs/BENCHMARK.md#trial-1-simple-tasks): việc đơn giản thì skill không tạo khác biệt; với yêu cầu dựng phần mềm thì agent viết ít mã hơn, nhưng vẫn không gợi ý ứng dụng sẵn có cho chủ cửa hàng như skill dặn. Số mã đó chưa được chạy, nên ít mã hơn chưa có nghĩa là tốt hơn.
 
 Kế hoạch là so cùng việc, cùng model, cùng công cụ, có và không có skill, tính cả chi phí của chính skill. Trong đó có những việc mà đáp án tốt nhất là không dùng framework, không tạo repo mới hoặc không viết dòng mã nào. Xem [kế hoạch đánh giá](docs/BENCHMARK.md) và [16 ca](evals/cases.json).
 
