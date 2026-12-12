@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Fifth trial recorded: other skills open AgentLess only when the route is unclear (4 of 4); library search works through a project's own rules, not through AgentLess. <!-- [2026-12-13 12:32 AM Johnny Chu - Chu Hoàng Anh] LIB-LOOKUP -->
+- `references/knowledge.md`: use the project's own search command first, retry with a shorter word, check for deprecation. `SKILL.md` is unchanged.
+- Integration guide: who does what, and the current state of Bizcity Open Library.
 - Guide and recording sheet for a trial with five non-technical people (Vietnamese), pass rule fixed in advance. No session has been run. <!-- [2026-12-12 11:59 PM Johnny Chu - Chu Hoàng Anh] USER-TRIAL -->
 - Fourth trial recorded: salon bookings and a shared customer book, 4 of 4 with the skill, 0 of 4 without. The skill is unchanged.
 
