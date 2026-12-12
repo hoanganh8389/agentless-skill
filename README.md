@@ -71,7 +71,7 @@ AgentLess uses the open [Agent Skills format](https://agentskills.io/specificati
 
 | Agent | Your skills folder | Project folder | Tested by us |
 | --- | --- | --- | --- |
-| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Chose it by itself in 10 of 10 build requests, and left it closed in 4 of 4 small tasks (2.1.333) |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Chose it by itself in 14 of 14 build requests, and left it closed in 4 of 4 small tasks (2.1.333) |
 | Codex | `~/.agents/skills/` | `.agents/skills/` | Format only |
 | Cursor | `~/.cursor/skills/` or `~/.agents/skills/` | `.cursor/skills/` or `.agents/skills/` | Format only |
 | Gemini CLI | `~/.gemini/skills/` or `~/.agents/skills/` | `.gemini/skills/` or `.agents/skills/` | Format only |
@@ -99,7 +99,7 @@ These show the decision the skill asks for. They are not recorded sessions.
 
 ## Benchmarks
 
-We claim no savings in tokens, time or money. Three [small trials](docs/BENCHMARK.md#trial-1-simple-tasks) so far. On simple tasks the skill made no difference. Asked for a shop system, the agent without it built its own page both times; with the current version it first suggested an existing app, 4 times out of 4. These are a few runs on one model, not proof of better results.
+We claim no savings in tokens, time or money. Four [small trials](docs/BENCHMARK.md#trial-1-simple-tasks) so far. On simple tasks the skill made no difference. Asked for a shop system, salon bookings or a shared customer book, the agent without it built its own tool 6 times out of 6; with the current version it first suggested an existing app, 8 times out of 8. These are a few runs on one model, not proof of better results.
 
 The plan compares the same task, model and tools with and without the skill, and counts the cost of the skill itself. It includes tasks where the best answer is no framework, no new repository or no code at all. See the [evaluation plan](docs/BENCHMARK.md) and the [16 cases](evals/cases.json).
 

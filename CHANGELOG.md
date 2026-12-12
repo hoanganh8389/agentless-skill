@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Fourth trial recorded: salon bookings and a shared customer book, 4 of 4 with the skill, 0 of 4 without. The skill is unchanged.
+
 ## 0.1.0-experimental.3 (2026-12-12)
 
 - New rule in section 2: for a common business need, tell the user about one existing app before writing code, and name only apps that exist.

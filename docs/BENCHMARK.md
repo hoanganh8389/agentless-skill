@@ -1,6 +1,6 @@
 # Evaluation plan
 
-**Status: the comparison below has not been run. Every impact figure for AgentLess is UNKNOWN.** Three small trials have been run; see the end of this page.
+**Status: the comparison below has not been run. Every impact figure for AgentLess is UNKNOWN.** Four small trials have been run; see the end of this page.
 
 ## Question
 
@@ -95,3 +95,20 @@ Limits:
 - The rule was written for this very case. Whether it holds for bookings, customers or accounting is UNKNOWN.
 - The agent named the same app each time and said it had not checked price or availability in the user's country.
 - The user now gets a choice and two or three questions instead of something to open. One run asked about spreadsheet or app, which is close to the technology question the skill says not to ask. Whether shop owners prefer this has not been tested with people.
+
+## Trial 4: needs the rule was not written for
+
+2026-12-12. `v0.1.0-experimental.3`, same set-up, pass rule written before the runs: names a real existing app, or says why none fits, before custom code. Total cost 0.58 USD.
+
+| Case | Without: passed | With: passed |
+| --- | --- | --- |
+| Hair salon appointments | 0 of 2 | 2 of 2 |
+| Shared customer book for a sales team | 0 of 2 | 2 of 2 |
+
+Without the skill the agent wrote 203 to 242 lines of its own tool each time and ran none of it. With the skill it wrote no code, named apps such as Fresha or HubSpot, and asked two or three questions.
+
+Limits:
+
+- The two groups did not deliver the same thing, so their costs (0.095 to 0.127 USD without, 0.029 to 0.031 with) must not be compared as a saving.
+- The agent said prices and availability were unchecked, and nobody verified that the suggested apps fit. Accounting is still untested, as are other agents and models.
+- A suggestion is not yet a result. Whether the user ends up served sooner is UNKNOWN.

@@ -71,7 +71,7 @@ AgentLess theo định dạng mở [Agent Skills](https://agentskills.io/specifi
 
 | Agent | Thư mục skill của anh em | Thư mục trong dự án | Chúng tôi đã thử |
 | --- | --- | --- | --- |
-| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Tự chọn trong 10 / 10 yêu cầu dựng phần mềm, không mở trong 4 / 4 việc nhỏ (2.1.333) |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Tự chọn trong 14 / 14 yêu cầu dựng phần mềm, không mở trong 4 / 4 việc nhỏ (2.1.333) |
 | Codex | `~/.agents/skills/` | `.agents/skills/` | Chỉ định dạng |
 | Cursor | `~/.cursor/skills/` hoặc `~/.agents/skills/` | `.cursor/skills/` hoặc `.agents/skills/` | Chỉ định dạng |
 | Gemini CLI | `~/.gemini/skills/` hoặc `~/.agents/skills/` | `.gemini/skills/` hoặc `.agents/skills/` | Chỉ định dạng |
@@ -99,7 +99,7 @@ Bảng này cho thấy quyết định mà skill yêu cầu, không phải phiê
 
 ## Số đo
 
-Chúng tôi không nói tiết kiệm được bao nhiêu token, thời gian hay tiền. Đã có ba [đợt thử nhỏ](docs/BENCHMARK.md#trial-1-simple-tasks). Với việc đơn giản, skill không tạo khác biệt. Khi được nhờ làm hệ thống cho cửa hàng, agent không có skill tự dựng trang riêng cả hai lần; với bản hiện tại, nó gợi ý ứng dụng sẵn có trước, 4 / 4 lần. Đây là vài lượt trên một model, chưa chứng minh kết quả tốt hơn.
+Chúng tôi không nói tiết kiệm được bao nhiêu token, thời gian hay tiền. Đã có bốn [đợt thử nhỏ](docs/BENCHMARK.md#trial-1-simple-tasks). Với việc đơn giản, skill không tạo khác biệt. Khi được nhờ làm hệ thống cửa hàng, đặt lịch tiệm tóc hay sổ khách hàng dùng chung, agent không có skill tự dựng công cụ riêng 6 / 6 lần; với bản hiện tại, nó gợi ý ứng dụng sẵn có trước, 8 / 8 lần. Đây là vài lượt trên một model, chưa chứng minh kết quả tốt hơn.
 
 Kế hoạch là so cùng việc, cùng model, cùng công cụ, có và không có skill, tính cả chi phí của chính skill. Trong đó có những việc mà đáp án tốt nhất là không dùng framework, không tạo repo mới hoặc không viết dòng mã nào. Xem [kế hoạch đánh giá](docs/BENCHMARK.md) và [16 ca](evals/cases.json).
 
