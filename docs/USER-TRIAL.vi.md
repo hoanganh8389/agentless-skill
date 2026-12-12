@@ -18,7 +18,7 @@ Chép đoạn dưới đây để gửi từng người.
 
 ## Trước buổi
 
-1. Dùng máy có Claude Code và cài bản `v0.1.0-experimental.3` theo [hướng dẫn cài đặt](../README.vi.md#cài-đặt).
+1. Dùng máy có Claude Code và cài bản `v0.1.0` theo [hướng dẫn cài đặt](../README.vi.md#cài-đặt).
 2. Dùng tài khoản máy không có ghi nhớ hay chỉ dẫn cá nhân. Nếu có, AI sẽ trả lời theo thói quen của chủ máy và làm lệch kết quả.
 3. Mở Claude Code trong một thư mục trống, mỗi người một thư mục mới.
 
