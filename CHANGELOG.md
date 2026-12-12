@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Guide and recording sheet for a trial with five non-technical people (Vietnamese), pass rule fixed in advance. No session has been run. <!-- [2026-12-12 11:59 PM Johnny Chu - Chu Hoàng Anh] USER-TRIAL -->
 - Fourth trial recorded: salon bookings and a shared customer book, 4 of 4 with the skill, 0 of 4 without. The skill is unchanged.
 
 ## 0.1.0-experimental.3 (2026-12-12)

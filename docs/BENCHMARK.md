@@ -112,3 +112,7 @@ Limits:
 - The two groups did not deliver the same thing, so their costs (0.095 to 0.127 USD without, 0.029 to 0.031 with) must not be compared as a saving.
 - The agent said prices and availability were unchecked, and nobody verified that the suggested apps fit. Accounting is still untested, as are other agents and models.
 - A suggestion is not yet a result. Whether the user ends up served sooner is UNKNOWN.
+
+## Next: people, not more runs
+
+Automated runs cannot say whether someone ends up served. The next check is five non-technical people, one real task each, with the pass rule fixed beforehand: at least 4 of 5 finish, with at most one helping hand each, and no error touching money, data or access. **Not run yet.** The session guide and the recording sheet are in Vietnamese: [USER-TRIAL.vi.md](USER-TRIAL.vi.md).
