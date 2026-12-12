@@ -71,7 +71,7 @@ AgentLess uses the open [Agent Skills format](https://agentskills.io/specificati
 
 | Agent | Your skills folder | Project folder | Tested by us |
 | --- | --- | --- | --- |
-| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Format only |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Found and listed (2.1.333); not yet seen choosing it |
 | Codex | `~/.agents/skills/` | `.agents/skills/` | Format only |
 | Cursor | `~/.cursor/skills/` or `~/.agents/skills/` | `.cursor/skills/` or `.agents/skills/` | Format only |
 | Gemini CLI | `~/.gemini/skills/` or `~/.agents/skills/` | `.gemini/skills/` or `.agents/skills/` | Format only |
@@ -99,7 +99,7 @@ These show the decision the skill asks for. They are not recorded sessions.
 
 ## Benchmarks
 
-There are no results yet, so we claim no savings in tokens, time or money.
+We claim no savings in tokens, time or money. A first [eight-run trial](docs/BENCHMARK.md#trial-2026-12-12) showed no difference: the agent handled those four simple tasks well without the skill, and never opened it.
 
 The plan compares the same task, model and tools with and without the skill, and counts the cost of the skill itself. It includes tasks where the best answer is no framework, no new repository or no code at all. See the [evaluation plan](docs/BENCHMARK.md) and the [16 cases](evals/cases.json).
 

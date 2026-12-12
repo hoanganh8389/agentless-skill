@@ -71,7 +71,7 @@ AgentLess theo định dạng mở [Agent Skills](https://agentskills.io/specifi
 
 | Agent | Thư mục skill của anh em | Thư mục trong dự án | Chúng tôi đã thử |
 | --- | --- | --- | --- |
-| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Chỉ định dạng |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Tìm thấy và liệt kê (2.1.333); chưa thấy tự chọn |
 | Codex | `~/.agents/skills/` | `.agents/skills/` | Chỉ định dạng |
 | Cursor | `~/.cursor/skills/` hoặc `~/.agents/skills/` | `.cursor/skills/` hoặc `.agents/skills/` | Chỉ định dạng |
 | Gemini CLI | `~/.gemini/skills/` hoặc `~/.agents/skills/` | `.gemini/skills/` hoặc `.agents/skills/` | Chỉ định dạng |
@@ -99,7 +99,7 @@ Bảng này cho thấy quyết định mà skill yêu cầu, không phải phiê
 
 ## Số đo
 
-Chưa có kết quả nào, nên chúng tôi không nói tiết kiệm được bao nhiêu token, thời gian hay tiền.
+Chúng tôi không nói tiết kiệm được bao nhiêu token, thời gian hay tiền. [Đợt thử tám lượt](docs/BENCHMARK.md#trial-2026-12-12) đầu tiên không thấy khác biệt: với bốn việc đơn giản đó, agent tự làm tốt và không lần nào mở skill.
 
 Kế hoạch là so cùng việc, cùng model, cùng công cụ, có và không có skill, tính cả chi phí của chính skill. Trong đó có những việc mà đáp án tốt nhất là không dùng framework, không tạo repo mới hoặc không viết dòng mã nào. Xem [kế hoạch đánh giá](docs/BENCHMARK.md) và [16 ca](evals/cases.json).
 
