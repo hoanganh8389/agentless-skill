@@ -41,7 +41,7 @@ Nó không phải runtime, máy chủ, cơ sở dữ liệu, bộ điều phối
 Không cần cài gì, dán đoạn này cho agent:
 
 ```text
-Đọc https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.0-experimental.3/skills/agentless/SKILL.md
+Đọc https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.0/skills/agentless/SKILL.md
 và làm theo cho việc này: <việc anh em cần>
 ```
 
@@ -50,7 +50,7 @@ và làm theo cho việc này: <việc anh em cần>
 Chép thư mục `skills/agentless` vào nơi agent đọc skill.
 
 ```bash
-git clone --depth 1 --branch v0.1.0-experimental.3 https://github.com/hoanganh8389/agentless-skill.git
+git clone --depth 1 --branch v0.1.0 https://github.com/hoanganh8389/agentless-skill.git
 mkdir -p ~/.claude/skills
 cp -r agentless-skill/skills/agentless ~/.claude/skills/
 ```
@@ -58,7 +58,7 @@ cp -r agentless-skill/skills/agentless ~/.claude/skills/
 Windows PowerShell:
 
 ```powershell
-git clone --depth 1 --branch v0.1.0-experimental.3 https://github.com/hoanganh8389/agentless-skill.git
+git clone --depth 1 --branch v0.1.0 https://github.com/hoanganh8389/agentless-skill.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
 Copy-Item -Recurse agentless-skill\skills\agentless "$HOME\.claude\skills\"
 ```
@@ -81,7 +81,7 @@ Thư mục lấy từ tài liệu của từng agent, đọc ngày 12/12/2026. "
 [Skills CLI](https://github.com/vercel-labs/skills) có ghi cách gọi dưới đây. Chúng tôi chưa chạy thử nó với repo này:
 
 ```bash
-npx skills add hoanganh8389/agentless-skill@v0.1.0-experimental.3 --skill agentless
+npx skills add hoanganh8389/agentless-skill@v0.1.0 --skill agentless
 ```
 
 ## Ví dụ
@@ -108,7 +108,7 @@ Kế hoạch là so cùng việc, cùng model, cùng công cụ, có và không 
 - Đây là lời dặn. Agent có thể bỏ qua, và một đường link không tự cài skill.
 - Nó có thể chọn sai. Làm quá tay hay làm quá sơ sài đều tính là hỏng; anh em [báo giúp](https://github.com/hoanganh8389/agentless-skill/issues).
 - Nó không thay cho việc soát bảo mật, pháp lý hay kế toán.
-- Bản này là bản thử nghiệm. Câu chữ có thể đổi, nên hãy ghim phiên bản.
+- Đây là bản đầu. Nó mới được chạy trên Claude Code, và chưa có buổi dùng thử nào với người ít rành công nghệ: xem [việc còn nợ](docs/BENCHMARK.md#still-open). Câu chữ có thể đổi, nên hãy ghim phiên bản.
 
 ## Hỏi đáp
 

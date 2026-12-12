@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.1.0 (2026-12-13)
+
+- First release without the experimental label. The instructions in `SKILL.md` are the same as in experimental.3. <!-- [2026-12-13 01:32 AM Johnny Chu - Chu Hoàng Anh] V010 -->
+- The evaluation page lists what is still open: Codex, Cursor, Gemini CLI, five non-technical people, an accounting need and the SilkBench comparison. None of these has been run.
+- `CITATION.cff` added.
 - Fifth trial recorded: other skills open AgentLess only when the route is unclear (4 of 4); library search works through a project's own rules, not through AgentLess. <!-- [2026-12-13 12:32 AM Johnny Chu - Chu Hoàng Anh] LIB-LOOKUP -->
 - `references/knowledge.md`: use the project's own search command first, retry with a shorter word, check for deprecation. `SKILL.md` is unchanged.
 - Integration guide: who does what, and the current state of Bizcity Open Library.

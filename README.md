@@ -41,7 +41,7 @@ It is not a runtime, a server, a database, an orchestrator or a framework. It is
 To try it without installing anything, paste this into your agent:
 
 ```text
-Read https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.0-experimental.3/skills/agentless/SKILL.md
+Read https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.0/skills/agentless/SKILL.md
 and follow it for this task: <what you want>
 ```
 
@@ -50,7 +50,7 @@ and follow it for this task: <what you want>
 Copy the `skills/agentless` folder to where your agent reads skills.
 
 ```bash
-git clone --depth 1 --branch v0.1.0-experimental.3 https://github.com/hoanganh8389/agentless-skill.git
+git clone --depth 1 --branch v0.1.0 https://github.com/hoanganh8389/agentless-skill.git
 mkdir -p ~/.claude/skills
 cp -r agentless-skill/skills/agentless ~/.claude/skills/
 ```
@@ -58,7 +58,7 @@ cp -r agentless-skill/skills/agentless ~/.claude/skills/
 Windows PowerShell:
 
 ```powershell
-git clone --depth 1 --branch v0.1.0-experimental.3 https://github.com/hoanganh8389/agentless-skill.git
+git clone --depth 1 --branch v0.1.0 https://github.com/hoanganh8389/agentless-skill.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
 Copy-Item -Recurse agentless-skill\skills\agentless "$HOME\.claude\skills\"
 ```
@@ -81,7 +81,7 @@ Folders come from each agent's own documentation, read on 2026-12-12. "Format on
 The [skills CLI](https://github.com/vercel-labs/skills) documents this form. We have not run it against this repository yet:
 
 ```bash
-npx skills add hoanganh8389/agentless-skill@v0.1.0-experimental.3 --skill agentless
+npx skills add hoanganh8389/agentless-skill@v0.1.0 --skill agentless
 ```
 
 ## Examples
@@ -108,7 +108,7 @@ The plan compares the same task, model and tools with and without the skill, and
 - It is guidance. An agent can ignore it, and a link to it does not install it.
 - It can route wrongly. Both overbuilding and underbuilding count as failures; please [report them](https://github.com/hoanganh8389/agentless-skill/issues).
 - It does not replace a security, legal or accounting review.
-- This is an experimental release. Wording may change, so pin a version.
+- This is an early release. It has been run on Claude Code only, and no trial with non-technical people has taken place yet: see [what is still open](docs/BENCHMARK.md#still-open). Wording may change, so pin a version.
 
 ## FAQ
 

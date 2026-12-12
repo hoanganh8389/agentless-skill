@@ -142,3 +142,15 @@ Limits: one model, small samples, and the last set-up changed several things at 
 ## Next: people, not more runs
 
 Automated runs cannot say whether someone ends up served. The next check is five non-technical people, one real task each, with the pass rule fixed beforehand: at least 4 of 5 finish, with at most one helping hand each, and no error touching money, data or access. **Not run yet.** The session guide and the recording sheet are in Vietnamese: [USER-TRIAL.vi.md](USER-TRIAL.vi.md).
+
+## Still open
+
+Not run as of 2026-12-13. Nothing here counts as passed until a dated result is added.
+
+| Check | State |
+| --- | --- |
+| Codex: opens the skill by itself for build requests, stays out of small edits | Pass rule and six runs prepared, not run |
+| Cursor, Gemini CLI | Format only |
+| Five non-technical people | [Guide ready](USER-TRIAL.vi.md), no session yet |
+| Accounting need | Not run |
+| SilkBench comparison of cost and result | Not run, so no savings are claimed |
