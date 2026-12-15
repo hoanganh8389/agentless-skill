@@ -46,3 +46,21 @@ Without a copy, read the static file for the installed version, `library/_agent/
 - `withheld`: the text was held back for review. Read the source.
 
 Other ecosystems have their own indexes. Nothing in this skill needs this one.
+
+## Business rules written as Silk Threads (optional)
+
+<!-- [2026-12-15 03:44 PM Johnny Chu - Chu Hoàng Anh] MAT-14 ON-06 — Open Neuralese -->
+Some projects record business decisions in `docs/silk/<id>.silk.md`. Before changing code that a thread covers, read the smallest level that answers the question:
+
+```bash
+node <bizcity-platform>/tools/silk.mjs project <id> --repo <project dir> --level card|essence|context --budget <tokens>
+```
+
+Start with `card` to see whether the thread is the right one, then `essence` (the rules, enough to implement), and `context` only when you need the history or sources. Without a local copy of the platform, published threads can be read from `https://bizcity.vn/wp-json/bizcity-library/v1/agent/silks?q=<intent>` and then `.../agent/silks/<owner>/<repo>/<id>?level=essence&budget=<tokens>`.
+
+- `BUDGET_TOO_SMALL`: the answer says the minimum budget. Raise it or read a smaller level. Do not work from a rule you have not read.
+- `trust.open_decisions` (Q1, Q2, …) are not decided. Ask the owner; do not pick an answer.
+- `trust.unresolved_conflicts`: report them; do not resolve one in code on your own.
+- `trust.implementation` and `trust.acceptance` say what is built and tested. `spec-only` or `not-recorded` means not built or not verified yet.
+- `freshness: stale`, `NOT_SHARED` or `NOT_FOUND`: read the thread file in the source repository at a fixed commit.
+- Token counts in the answer are estimates (bytes / 4), not a model's tokenizer.
