@@ -3,9 +3,9 @@
 [English](README.md) · **Tiếng Việt**
 
 <!-- opensilk:campaign:start -->
-<p align="center"><a href="https://github.com/hoanganh8389/open-silk"><img src="https://raw.githubusercontent.com/hoanganh8389/opensilk-growth/main/brand/kill-saas-now.vi.svg" alt="BỎ SAAS NGAY. 10 phút. 90% đã làm sẵn. Nếu bạn muốn. Xây để sở hữu. Nhanh nhờ dùng lại. Tin nhờ bằng chứng." width="720"></a></p>
+<p align="center"><a href="https://github.com/hoanganh8389/open-silk"><img src="https://raw.githubusercontent.com/hoanganh8389/opensilk-growth/main/brand/kill-saas-now.vi.svg" alt="BỎ SAAS NGAY. 10 phút. 90% đã xong. Nếu bạn muốn." width="720"></a></p>
 
-**BỎ SAAS NGAY. 10 phút. 90% đã làm sẵn. Nếu bạn muốn.** Xây để sở hữu. Nhanh nhờ dùng lại. Tin nhờ bằng chứng.
+**BỎ SAAS NGAY. 10 phút. 90% đã xong. Nếu bạn muốn.**
 
 **Bỏ một SaaS. Làm chủ doanh nghiệp của bạn.**
 
