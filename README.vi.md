@@ -2,6 +2,23 @@
 
 [English](README.md) · **Tiếng Việt**
 
+<!-- opensilk:campaign:start -->
+<p align="center"><a href="https://github.com/hoanganh8389/open-silk"><img src="https://raw.githubusercontent.com/hoanganh8389/opensilk-growth/main/brand/kill-saas-now.vi.svg" alt="BỎ SAAS NGAY. 10 phút. 90% đã làm sẵn. Nếu bạn muốn. Xây để sở hữu. Nhanh nhờ dùng lại. Tin nhờ bằng chứng." width="720"></a></p>
+
+**BỎ SAAS NGAY. 10 phút. 90% đã làm sẵn. Nếu bạn muốn.** Xây để sở hữu. Nhanh nhờ dùng lại. Tin nhờ bằng chứng.
+
+**Bỏ một SaaS. Làm chủ doanh nghiệp của bạn.**
+
+- **Sở hữu khách hàng** — [Open Cake](https://github.com/hoanganh8389/open-cake).
+- **Sở hữu bán hàng** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
+- **Sở hữu số liệu** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
+- **Sở hữu công nghệ** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
+
+**Repo này: Đừng phí token.**
+
+<sub>Bỏ nghĩa là tự chọn dừng thuê bao, sau khi đã chuyển dữ liệu, sao lưu và nghiệm thu. Thấy SaaS vẫn hợp thì cứ giữ.</sub>
+<!-- opensilk:campaign:end -->
+
 Anh em nhờ AI làm một công cụ nhỏ. Nó mở hẳn một dự án: một framework, một cơ sở dữ liệu, năm agent con, một kế hoạch mười hai giai đoạn. Trong khi anh em chỉ cần thứ dùng được ngay hôm nay.
 
 **AgentLess là một skill nhỏ dạy agent AI bớt làm việc thừa.** Nó chọn đường đơn giản nhất mà vẫn an toàn, giao kết quả, kiểm lại, rồi dừng.
