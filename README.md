@@ -2,6 +2,23 @@
 
 **English** · [Tiếng Việt](README.vi.md)
 
+<!-- opensilk:campaign:start -->
+<p align="center"><a href="https://github.com/hoanganh8389/open-silk"><img src="https://raw.githubusercontent.com/hoanganh8389/opensilk-growth/main/brand/kill-saas-now.svg" alt="KILL SAAS NOW. 10 minutes. 90% done. If you want." width="720"></a></p>
+
+**KILL SAAS NOW. 10 minutes. 90% done. If you want.**
+
+**Kill one SaaS. Own your business.**
+
+- **Own your customers** — [Open Cake](https://github.com/hoanganh8389/open-cake).
+- **Own your sales** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
+- **Own your numbers** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
+- **Own your technology** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
+
+**This repo: Stop Wasting Tokens.**
+
+<sub>Kill means ending a subscription by choice, after you migrate, back up and accept the result. Keep your SaaS if it is the right choice.</sub>
+<!-- opensilk:campaign:end -->
+
 You ask an AI agent for a small tool. It starts a project: a framework, a database, five sub-agents, a plan in twelve phases. You wanted something you could use today.
 
 **AgentLess is one small skill that teaches AI agents to do less unnecessary work.** It picks the simplest safe route to the result, delivers it, checks it, and stops.
