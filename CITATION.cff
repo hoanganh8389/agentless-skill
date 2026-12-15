@@ -3,7 +3,7 @@ message: If you use this skill, please cite it as below.
 title: AgentLess Skill
 authors:
   - name: "Johnny Chu - Chu Hoàng Anh"
-version: "0.1.0"
-date-released: "2026-12-13"
+version: "0.1.1"
+date-released: "2026-12-15"
 license: MIT
 repository-code: https://github.com/hoanganh8389/agentless-skill
