@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.1.1 (2026-12-15)
+
 - `references/knowledge.md`: how to read business rules written as Silk Threads at the level and token budget needed (`silk.mjs project`, or the published `agent/silks` endpoint), and what to do with open decisions, conflicts and a budget that is too small. `SKILL.md` is unchanged. <!-- [2026-12-15 03:44 PM Johnny Chu - Chu Hoàng Anh] MAT-14 ON-06 -->
 
 ## 0.1.0 (2026-12-13)
