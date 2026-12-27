@@ -12,7 +12,7 @@
 - **Own your customers** — [Open Cake](https://github.com/hoanganh8389/open-cake).
 - **Own your sales** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
 - **Own your numbers** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Own your technology** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
+- **Own your technology** — [Open Backend](https://github.com/hoanganh8389/open-silk).
 
 **This repo: Stop Wasting Tokens.**
 
@@ -137,7 +137,7 @@ No. It is an instruction file for the agent you already use. Nothing runs, and t
 
 That is the aim, not a measured result. Loading the skill costs tokens too, and the evaluation counts them.
 
-### Do I need OpenSilk or Bizcity?
+### Do I need Open Backend or Bizcity?
 
 No. Any suitable tool, app or library is a valid route, including none.
 
@@ -145,12 +145,12 @@ No. Any suitable tool, app or library is a valid route, including none.
 
 No. [Agentless](https://github.com/OpenAutoCoder/Agentless) is a separate research project about fixing software issues. The two are not related.
 
-## Open Library and OpenSilk
+## Open Library and Open Backend
 
 The skill works by itself. For business software, two optional sources help:
 
 - [Bizcity Open Library](https://github.com/hoanganh8389/bizcity-platform/tree/main/library): a catalog of reusable functions, by version.
-- [OpenSilk](https://github.com/hoanganh8389/open-silk): a foundation for business apps that need roles, documents, approvals and an audit trail.
+- [Open Backend](https://github.com/hoanganh8389/open-silk): a foundation for business apps that need roles, documents, approvals and an audit trail.
 
 Building a skill of your own? [Call AgentLess from it](docs/INTEGRATION.md) without copying it.
 

@@ -12,7 +12,7 @@
 - **Sở hữu khách hàng** — [Open Cake](https://github.com/hoanganh8389/open-cake).
 - **Sở hữu bán hàng** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
 - **Sở hữu số liệu** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Sở hữu công nghệ** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
+- **Sở hữu công nghệ** — [Open Backend](https://github.com/hoanganh8389/open-silk).
 
 **Repo này: Đừng phí token.**
 
@@ -137,7 +137,7 @@ Không. Nó là tệp hướng dẫn cho agent anh em đang dùng. Không có g�
 
 Đó là mục tiêu, chưa phải số đo. Nạp skill cũng tốn token, và phần đánh giá có tính khoản này.
 
-### Có cần OpenSilk hay Bizcity không?
+### Có cần Open Backend hay Bizcity không?
 
 Không. Công cụ, ứng dụng hay thư viện nào phù hợp cũng được, kể cả không dùng gì.
 
@@ -145,12 +145,12 @@ Không. Công cụ, ứng dụng hay thư viện nào phù hợp cũng được,
 
 Không. [Agentless](https://github.com/OpenAutoCoder/Agentless) là một dự án nghiên cứu khác, về sửa lỗi phần mềm. Hai bên không liên quan.
 
-## Open Library và OpenSilk
+## Open Library và Open Backend
 
 Skill tự chạy được một mình. Khi làm phần mềm doanh nghiệp, có hai nguồn tuỳ chọn:
 
 - [Bizcity Open Library](https://github.com/hoanganh8389/bizcity-platform/tree/main/library): danh mục hàm dùng lại được, theo từng phiên bản.
-- [OpenSilk](https://github.com/hoanganh8389/open-silk): nền cho ứng dụng doanh nghiệp cần vai trò, chứng từ, phê duyệt và nhật ký.
+- [Open Backend](https://github.com/hoanganh8389/open-silk): nền cho ứng dụng doanh nghiệp cần vai trò, chứng từ, phê duyệt và nhật ký.
 
 Anh em đang viết skill riêng? [Gọi AgentLess từ skill đó](docs/INTEGRATION.md), không cần chép lại.
 
